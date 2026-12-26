@@ -1,0 +1,1 @@
+{"name":"교무수첩","short_name":"교무수첩","description":"학교 업무 간소화 프로그램과 잇는 교사용 교무수첩","start_url":"/gyomu/","display":"standalone","background_color":"#fffefb","theme_color":"#3f5f68","lang":"ko","scope":"/gyomu/","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
